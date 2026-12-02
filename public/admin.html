@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#e2336f">
+<title>Panel · Frestqui</title>
+<link rel="icon" type="image/png" href="/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&family=DM+Sans:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/panel.css">
+<script src="/js/panel.js" defer></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="i-inicio" viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1Z"/></symbol>
+  <symbol id="i-pedidos" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+  <symbol id="i-prod" viewBox="0 0 24 24"><path d="M7 10a5 5 0 0 1 10 0"/><path d="M6 10h12l-1.5 9a2 2 0 0 1-2 1.7h-5A2 2 0 0 1 7.5 19L6 10Z"/><path d="M12 5V3"/></symbol>
+  <symbol id="i-cat" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></symbol>
+  <symbol id="i-ventas" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+  <symbol id="i-pago" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h3"/></symbol>
+  <symbol id="i-ajustes" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20a6.5 6.5 0 0 0-4-6"/></symbol>
+  <symbol id="i-salir" viewBox="0 0 24 24"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 16l-4-4 4-4M6 12h10"/></symbol>
+  <symbol id="i-mas" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-foto" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-8 8"/></symbol>
+  <symbol id="i-lapiz" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16v4Z"/></symbol>
+  <symbol id="i-basura" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol>
+  <symbol id="i-arriba" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></symbol>
+  <symbol id="i-abajo" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-cash" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 10v4M18 10v4"/></symbol>
+  <symbol id="i-banco" viewBox="0 0 24 24"><path d="M3 10 12 4l9 6M5 10v8M9 10v8M15 10v8M19 10v8M3 20h18"/></symbol>
+  <symbol id="i-moto" viewBox="0 0 24 24"><circle cx="5.5" cy="17" r="3"/><circle cx="18.5" cy="17" r="3"/><path d="M8.5 17h7l-3-7h-4M15 6h3l2 6"/></symbol>
+  <symbol id="i-tarjeta" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></symbol>
+  <symbol id="i-ok" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+  <symbol id="i-dinero" viewBox="0 0 24 24"><path d="M12 3v18M17 7.5C17 5.6 14.8 5 12 5s-5 .9-5 3 2.4 2.7 5 3.2 5 1.2 5 3.3-2.2 3.5-5 3.5-5-.8-5-2.8"/></symbol>
+  <symbol id="i-campana" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4l2-2ZM10 20a2 2 0 0 0 4 0"/></symbol>
+</svg>
+
+<!-- LOGIN -->
+<div id="login">
+  <form class="caja-login" id="formLogin" novalidate>
+    <img src="/img/logo.webp" alt="">
+    <span class="nombre-mini">Frestqui</span>
+    <p id="loginSub">Panel de administración</p>
+    <div id="camposSetup" hidden>
+      <label class="campo"><span>Código de instalación</span><input id="lCodigo" autocomplete="off"></label>
+      <label class="campo"><span>Tu nombre</span><input id="lNombre" autocomplete="name" maxlength="60"></label>
+    </div>
+    <label class="campo"><span>Usuario</span><input id="lUsuario" autocomplete="username" maxlength="40" autocapitalize="none"></label>
+    <label class="campo"><span>Contraseña</span><input id="lClave" type="password" autocomplete="current-password"></label>
+    <div id="camposSetup2" hidden><label class="campo"><span>Repite la contraseña</span><input id="lClave2" type="password" autocomplete="new-password"></label></div>
+    <div class="err-login" id="errLogin"></div>
+    <button class="btn rosa full" type="submit" id="btnLogin">Entrar al panel</button>
+    <a class="volver-tienda" href="/">← Volver a la tienda</a>
+  </form>
+</div>
+
+<div class="fondo-vivo"><i style="width:40vmax;height:40vmax;background:#ffd3e4;left:-10vmax;top:-12vmax;--x:8vmax;--y:6vmax"></i><i style="width:34vmax;height:34vmax;background:#ffe4d1;right:-10vmax;bottom:-12vmax;--x:-8vmax;--y:-6vmax;animation-delay:-6s"></i></div>
+<div class="aviso-ped" id="avisoPed"><span class="camp"><svg class="i"><use href="#i-campana"/></svg></span><div><b id="avTit">¡Pedido nuevo!</b><small id="avSub"></small></div></div>
+<div class="app" id="app" hidden>
+  <aside class="lado">
+    <div class="marca"><img src="/img/logo.webp" alt=""><div><span class="nombre-mini">Frestqui</span><small>Panel de administración</small></div></div>
+    <nav id="navLado"><span class="indic" id="indic"></span>
+    <div class="grupo">TIENDA</div>
+    <a data-v="inicio" class="on"><svg class="i"><use href="#i-inicio"/></svg>Resumen</a>
+    <a data-v="pedidos"><svg class="i"><use href="#i-pedidos"/></svg>Pedidos<span class="cuenta" id="cNuevos">0</span></a>
+    <a data-v="ventas"><svg class="i"><use href="#i-ventas"/></svg>Ventas</a>
+    <div class="grupo">MENÚ</div>
+    <a data-v="productos"><svg class="i"><use href="#i-prod"/></svg>Productos</a>
+    <a data-v="categorias"><svg class="i"><use href="#i-cat"/></svg>Categorías</a>
+    <div class="grupo">AJUSTES</div>
+    <a data-v="pagos"><svg class="i"><use href="#i-pago"/></svg>Formas de pago</a>
+    <a data-v="entrega"><svg class="i"><use href="#i-moto"/></svg>Entrega</a>
+    <a data-v="ajustes"><svg class="i"><use href="#i-ajustes"/></svg>Mi tienda</a>
+    <a data-v="usuarios"><svg class="i"><use href="#i-users"/></svg>Usuarios</a>
+    </nav>
+    <div class="abajo"><a id="yoBtn"><svg class="i"><use href="#i-users"/></svg><span id="yoNombre">Mi cuenta</span></a><a href="/" target="_blank" rel="noopener"><svg class="i"><use href="#i-inicio"/></svg>Ver la tienda</a><a id="salir"><svg class="i"><use href="#i-salir"/></svg>Cerrar sesión</a></div>
+  </aside>
+  <main>
+    <div class="top">
+      <div><h1 id="titulo">Resumen</h1><p id="sub">Así va tu tienda hoy</p></div>
+      <div class="estado-tienda">Tienda <span id="txtAbierta">abierta</span><button class="sw" id="swTienda" aria-label="Abrir o cerrar tienda"></button></div>
+    </div>
+    <div id="vista"></div>
+  </main>
+</div>
+
+<div class="velo" id="velo"><div class="modal" id="modal"></div></div>
+<div id="toast"><svg class="i"><use href="#i-ok"/></svg><span></span></div>
+</body>
+</html>

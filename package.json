@@ -1,0 +1,15 @@
+{
+  "name": "frestqui",
+  "version": "1.0.0",
+  "description": "Tienda en línea y panel de Frestqui (Baní, RD)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "SETUP_CODE=prueba123 node --watch server.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "mongodb": "^6.10.0"
+  }
+}
